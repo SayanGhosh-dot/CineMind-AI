@@ -1,5 +1,5 @@
 import User from "../models/User.js";
-import Movie from "../models/Movie.js";
+import Movie from "../models/movie.js";
 import {
     getPosterUrl,
     getBackdropUrl
