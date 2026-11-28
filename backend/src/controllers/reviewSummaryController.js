@@ -1,6 +1,6 @@
 
 import Review from "../models/Review.js";
-import Movie from "../models/Movie.js";
+import Movie from "../models/movie.js";
 import { generateAIResponse } from "../services/geminiService.js";
 
 // Safely parse Gemini JSON response

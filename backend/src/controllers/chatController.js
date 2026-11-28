@@ -2,7 +2,7 @@
 import { generateAIResponse } from "../services/geminiService.js";
 import { generateQueryEmbedding } from "../services/embeddingService.js";
 import { searchSimilarMovies } from "../services/qdrantService.js";
-import Movie from "../models/Movie.js";
+import Movie from "../models/movie.js";
 import User from "../models/User.js";
 import { getPosterUrl } from "../utils/imageUtils.js";
 

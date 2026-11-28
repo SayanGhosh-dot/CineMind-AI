@@ -1,5 +1,5 @@
 import Review from "../models/Review.js";
-import Movie from "../models/Movie.js";
+import Movie from "../models/movie.js";
 
 // Create a movie review
 export const createReview = async (req, res) => {
