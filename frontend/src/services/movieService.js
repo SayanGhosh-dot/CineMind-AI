@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/movies";
+const API_URL = `${import.meta.env.VITE_API_URL}/api/movies`;
 
 export const getMovies = async () => {
     const response = await fetch(

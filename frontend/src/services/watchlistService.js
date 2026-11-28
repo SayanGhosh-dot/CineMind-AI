@@ -1,5 +1,6 @@
 
-const API_URL = "http://localhost:5000/api/watchlist";
+
+const API_URL = `${import.meta.env.VITE_API_URL}/api/watchlist`;
 
 // Get user's watchlist
 export const getWatchlist = async (token) => {

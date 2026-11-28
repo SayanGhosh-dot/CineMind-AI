@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/reviews";
+const API_URL = `${import.meta.env.VITE_API_URL}/api/reviews`;
 
 // Get all reviews for a particular movie
 export const getMovieReviews = async (movieId) => {
@@ -71,9 +71,11 @@ export const deleteReview = async (reviewId, token) => {
 
     return data;
 };
+
+// Summarize reviews using AI
 export const summarizeReviews = async (movieId, token) => {
     const response = await fetch(
-        `http://localhost:5000/api/ai/summarize-reviews/${movieId}`,
+        `${import.meta.env.VITE_API_URL}/api/ai/summarize-reviews/${movieId}`,
         {
             method: "POST",
             headers: {

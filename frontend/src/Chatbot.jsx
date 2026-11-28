@@ -138,7 +138,7 @@ function Chatbot({ onBack, onMovieClick }) {
                 .map(({ role, content }) => ({ role, content }));
 
             const response = await fetch(
-                "http://localhost:5000/api/ai/chat",
+                `${import.meta.env.VITE_API_URL}/api/ai/chat`,
                 {
                     method: "POST",
                     headers: {
